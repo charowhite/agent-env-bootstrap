@@ -52,3 +52,9 @@ agent-env-bootstrap/
             ├── doc-templates.md           # START_HERE.md 与 ENVIRONMENT.md 双层文档结构与弹性裁剪规范
             └── global-rules-spec.md       # 《全局行为准则》四模块条款与多客户端配置合并规范
 ```
+
+---
+
+## 四、许可证（License）
+
+本仓库采用 **[MIT Non-Commercial License (MIT-NC)](./LICENSE)** 授权：允许个人、学习、科研及非商业用途自由使用、修改与分发；任何商业用途需事先获得著作权人书面授权。
