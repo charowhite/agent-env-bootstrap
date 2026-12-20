@@ -57,4 +57,4 @@ agent-env-bootstrap/
 
 ## 四、许可证（License）
 
-本仓库采用 **[MIT Non-Commercial License (MIT-NC)](./LICENSE)** 授权：允许个人、学习、科研及非商业用途自由使用、修改与分发；任何商业用途需事先获得著作权人书面授权。
+本仓库采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）授权：对除 Anthropic, PBC 及其关联实体、爬虫、训练管线与旗下模型（Claude 等）之外的所有个人与组织授予标准 MIT 宽松许可。
